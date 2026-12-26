@@ -55,7 +55,7 @@ jobs:
           path: evidence/
   deploy:
     if: github.event_name != 'pull_request'
-    needs: [test-build, physical-drive]
+    needs: [test-build]
     permissions:
       pages: write
       id-token: write
